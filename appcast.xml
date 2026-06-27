@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Sparkle appcast for Beam Host. The release script (scripts/release-host.sh)
+  inserts a new <item> here on each release. Host this file at a stable HTTPS URL
+  and point the app's SUFeedURL (Info.plist) at it.
+-->
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Beam Host</title>
+    <description>Updates for Beam Host.</description>
+    <language>en</language>
+  </channel>
+</rss>
